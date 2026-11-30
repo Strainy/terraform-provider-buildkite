@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Features
+
+* Add `aws_kms_key` and `gcp_kms_key` attributes to the `buildkite_signed_pipeline_steps` data source, letting it sign pipeline steps via AWS KMS (ECC_NIST_P256/ES256) or GCP KMS (6 algorithms, ES256/ES384/RS256/RS512/PS256/PS512) signing keys.
+
 ### Changed
 
 * SUP-9121: `buildkite_signed_pipeline_steps` now rejects ML-DSA keys. The error is "signing pipelines with ML-DSA-65 keys isn't supported yet". The Buildkite agent doesn't sign with ML-DSA keys yet either.
